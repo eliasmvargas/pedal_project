@@ -1,0 +1,111 @@
+(footprint "Switch_spst_lugs"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 7.9 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b1e46165-db0b-4de7-99c9-4be752bde2d7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "sw_spst_lugs"
+		(at 0 9.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "23950d25-eff6-45e2-8ed7-404936b188c4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1a6ae0fe-18f9-473a-9149-d458adb9d2a4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b170f391-291f-44cd-a31c-e6079707ef04")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.95 -6.6)
+		(end 3.95 6.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "b221fab4-679d-4a73-a149-37335c604d0d")
+	)
+	(fp_rect
+		(start -3.95 -6.6)
+		(end 3.95 6.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.SilkS")
+		(uuid "e5b12c78-b049-45d6-af1b-7bfa2b21abca")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 10.9 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "135efc74-c3ae-4aca-98c9-1464023ec388")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 3 1.8)
+		(drill oval 2 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.5)
+		(uuid "da470cb0-36a7-4b89-afa5-c05f89437559")
+	)
+	(pad "2" thru_hole roundrect
+		(at 0 -4.7)
+		(size 3 1.8)
+		(drill oval 2 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.5)
+		(uuid "fc59106c-e38e-4846-bf25-5534871b5087")
+	)
+	(embedded_fonts no)
+)
