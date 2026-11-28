@@ -70,7 +70,24 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|130400000|127020000|bf42dfe9-d029-4056-aef6-9fecfd4b7bc4|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|178400000|127520000|fa334101-4874-48e3-ae82-102ad93f6579|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|154400000|105750000|e97f5b20-84f8-4de1-a2c9-e2f999e15b9e|f203314c-d040-414d-a55d-7de7d7dcd5f1",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|154400000|108290000|443e2a6a-e040-4e2d-9dd3-332ffad8c3b3|f203314c-d040-414d-a55d-7de7d7dcd5f1",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -560,9 +577,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "gerbers/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "pedal_project.stl",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -697,7 +714,7 @@
         "uuid": "2e3e7ef2-c686-43e7-9e7b-656aee0b1f59"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR1-25,A1,C1-9,D1-3,J1-3,R1-11,RV1-6,SW1-5,U1",
+    "used_designators": "#FLG1-3,#PWR1-25,A1,C1-10,D1-3,J1-3,R1-11,RV1-6,SW1-5,U1",
     "variants": []
   },
   "sheets": [
